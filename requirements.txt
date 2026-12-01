@@ -1,0 +1,8 @@
+# Dependências de execução (usado pelo Streamlit Community Cloud).
+# Para desenvolvimento local, prefira: pip install -e ".[dev]"
+duckdb>=1.1
+pandas>=2.2
+numpy>=1.26
+websockets>=13
+python-dotenv>=1.0
+streamlit>=1.40
